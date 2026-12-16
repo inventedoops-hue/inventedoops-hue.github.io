@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Log in with TikTok - Oops Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1716);--ink:light-dark(#14201f,#e8f1ef);--soft:light-dark(#4a5a58,#a9bbb8);--band:#12766b;--line:light-dark(#d9e4e2,#243835);--acc:#e8336b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Montserrat,system-ui,sans-serif;font-weight:500;overflow-x:clip}
+header{background:var(--band);color:#fff;padding:48px 20px 40px}
+header div,main{max-width:760px;margin:0 auto}
+header p{margin:0 0 8px;font-weight:700;opacity:.85}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0 0 12px;font-weight:800}
+header small{font-size:15px;opacity:.85}
+main{padding:32px 20px 64px}
+h2{font-size:22px;line-height:1.2;margin:40px 0 8px;font-weight:800}
+p,li{max-width:68ch}
+ul{padding-left:22px}li{margin:6px 0}
+a{color:var(--band);text-underline-offset:3px}:root[data-theme=dark] a{color:#5fd3c3}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) a{color:#5fd3c3}}
+.sum{border-left:4px solid var(--acc);padding:4px 0 4px 16px;margin:0 0 8px}
+.tt{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff!important;text-decoration:none;font-weight:800;font-size:17px;padding:14px 22px;border-radius:10px;margin-top:18px}.tt:hover{background:#222}.tt svg{width:22px;height:22px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:15px;padding-top:16px;margin-top:48px}
+</style>
+</head>
+<body>
+<header><div><p><a href="../" style="color:#fff">Oops Studio</a></p><h1>Log in with TikTok</h1><small>Connect a TikTok account to Oops Studio</small><br><a class="tt" href="http://127.0.0.1:4747/"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#25F4EE" d="M20 19v-2a14 14 0 0 0-2-.1A13 13 0 0 0 10.5 40a13 13 0 0 1 9.5-21z"/><path fill="#FE2C55" d="M33 7h-5v26a5 5 0 1 1-5-5v-6a11 11 0 1 0 11 11V19a15 15 0 0 0 8 2.6v-6A8 8 0 0 1 33 7z"/><path fill="#fff" d="M31 5h-5v26a5 5 0 1 1-5-5v-6a11 11 0 1 0 11 11V17a15 15 0 0 0 8 2.6v-6A8 8 0 0 1 31 5z"/></svg>Log in with TikTok</a></div></header>
+<main>
+<p class="sum">Oops Studio is a desktop app. Logging in happens on TikTok's own login page, opened from the app. Oops Studio never sees the TikTok password.</p>
+<h2>How logging in works</h2>
+<ol>
+<li>Open Oops Studio on the computer (the button above opens it when it is running).</li>
+<li>Go to <b>Accounts</b> and click <b>Sign in with TikTok</b>.</li>
+<li>TikTok's login page opens in the browser. Log in and review the permissions Oops Studio asks for:
+<ul><li><b>user.info.basic</b>: the TikTok name and picture, to show which account is connected.</li>
+<li><b>video.upload</b>: send a finished video to the TikTok inbox as a draft.</li>
+<li><b>video.publish</b>: post a video from the post screen, after choosing who can see it.</li></ul></li>
+<li>Click <b>Authorize</b>. TikTok returns to Oops Studio, which shows the account as connected.</li>
+</ol>
+<h2>Logging out</h2>
+<p>Click <b>Disconnect</b> next to TikTok in Oops Studio. Access can also be removed any time in the TikTok app: Settings and privacy, Security, Manage app permissions.</p>
+<p>Read the <a href="../privacy/">privacy policy</a> and <a href="../terms/">terms of service</a>.</p>
+<footer>Questions: <a href="mailto:inventedoops@gmail.com">inventedoops@gmail.com</a></footer>
+</main>
+</body>
+</html>
